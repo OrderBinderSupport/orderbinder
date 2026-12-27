@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrderBinder — Amazon Invoice &amp; Excel Exporter for Chrome</title>
+  <meta name="description" content="Download all your Amazon PDF invoices in one renamed ZIP file plus an Excel-ready CSV summary. 100% local in Google Chrome — nothing uploaded.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="OrderBinder logo">
+        <span>OrderBinder</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:orderbinder.support@proton.me">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">Chrome Extension (MV3) &bull; 100% Local in Your Browser</span>
+          <h1>Download all your Amazon invoices in one renamed ZIP.</h1>
+          <p class="hero-lead">
+            Stop opening 50 orders one by one every tax quarter. OrderBinder grabs available official VAT PDFs,
+            generates clean A4 receipt summaries when no native VAT PDF exists, and exports an Excel-ready CSV
+            straight inside Chrome.
+          </p>
+          <div class="hero-cta">
+            <a href="#pricing" class="btn btn-primary">View Pricing &amp; Passes</a>
+            <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
+          </div>
+          <!-- Replace this note with the live Chrome Web Store install link once approved -->
+          <p class="hero-note">Free for up to 5 orders per run &bull; Chrome Web Store listing v1.0 &bull; No account required</p>
+        </div>
+
+        <aside class="mockup" aria-label="OrderBinder side panel preview">
+          <div class="mockup-top">
+            <div class="mockup-brand">
+              <img src="logo.png" alt="OrderBinder icon">
+              <span>OrderBinder</span>
+            </div>
+            <span class="mockup-badge">Pro Active</span>
+          </div>
+          <div class="mockup-status">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Connected to Amazon.de — ready</span>
+          </div>
+          <div class="mockup-box">
+            <div class="mockup-summary">
+              <span>Q4 2026 &bull; 5 orders</span>
+              <span>Total: 1,927.79 EUR</span>
+            </div>
+            <div class="mockup-row"><span>2026-12-21_AmazonDE</span><span>1249.90 EUR</span></div>
+            <div class="mockup-row"><span>2026-12-14_AmazonDE</span><span>189.00 EUR</span></div>
+            <div class="mockup-row"><span>2026-12-03_AmazonDE</span><span>49.90 EUR</span></div>
+            <div class="mockup-row"><span>2026-11-26_AmazonDE</span><span>329.00 EUR</span></div>
+            <div class="mockup-row"><span>2026-11-18_AmazonDE</span><span>109.99 EUR</span></div>
+          </div>
+          <div class="mockup-btn">2. Download All Invoices (.zip)</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for freelancers, sellers, and bookkeepers</h2>
+          <p>Everything stays on your computer. No logins shared, no cloud inbox scanning, and no monthly accounting bloat.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Clean Accountant File Names</h3>
+            <p>Every PDF is automatically renamed with the date, storefront, amount, and order ID so your folders sort chronologically on Windows and macOS.</p>
+            <span class="code-inline">2026-12-21_AmazonDE_1249.90EUR_304-8824193-4102751.pdf</span>
+          </article>
+
+          <article class="card">
+            <h3>Official VAT PDFs + A4 Summary Fallback</h3>
+            <p>Downloads official Amazon VAT PDF invoices (including multi-shipment orders). When an order does not expose a VAT PDF (common on Amazon.com), OrderBinder generates a clean local A4 receipt summary PDF.</p>
+          </article>
+
+          <article class="card">
+            <h3>Excel-Ready UTF-8 Summary (.csv)</h3>
+            <p>Bundles <code>Accountant_Summary.csv</code> with Order Date, Order ID, Marketplace, Currency, Subtotal, Shipping, Tax / VAT, Total, Items, and per-currency totals — formatted cleanly for Excel and LibreOffice Calc.</p>
+          </article>
+
+          <article class="card">
+            <h3>12 Amazon Regions, Zero Backend Servers</h3>
+            <p>Supports Amazon .com, .co.uk, .de, .fr, .it, .es, .nl, .pl, .se, .com.be, .ca, and .com.au. All parsing, PDF assembly, and ZIP archiving happen locally in Chrome.</p>
+          </article>
+        </div>
+
+        <figure class="preview-frame">
+          <img src="preview-csv.png" alt="Sample Accountant_Summary.csv generated by OrderBinder open in LibreOffice Calc showing dates, order IDs, VAT amounts, and EUR totals">
+          <figcaption class="preview-caption">Sample <code>Accountant_Summary.csv</code> output bundled automatically inside your exported ZIP archive.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>How it works &amp; instant delivery</h2>
+          <p>Export a full tax quarter in under two minutes with zero setup.</p>
+        </div>
+
+        <div class="steps">
+          <article class="card">
+            <div class="step-num">1</div>
+            <h3>Open Amazon Orders</h3>
+            <p>Sign into your Amazon Orders page in Google Chrome and open the OrderBinder side panel next to the tab.</p>
+          </article>
+
+          <article class="card">
+            <div class="step-num">2</div>
+            <h3>Scan &amp; Download Free</h3>
+            <p>Choose a preset (Q4 2026, Full Year, Last Month, or custom dates) and click <strong>1. Find My Orders</strong>. Export up to 5 orders free to confirm everything works on your account.</p>
+          </article>
+
+          <article class="card">
+            <div class="step-num">3</div>
+            <h3>Unlock Unlimited Instantly</h3>
+            <p>Purchase a Season Pass or Pro Annual license via Polar.sh. Your license key is delivered immediately on screen and by email — paste it into <strong>Upgrade / Key</strong> inside OrderBinder (valid on up to 3 Chrome browsers).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Simple, transparent pricing</h2>
+          <p>Test on your real Amazon account for free before paying a cent. No hidden fees.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-label">Free Plan</div>
+            <div class="price-amount">$0</div>
+            <p class="price-sub">Try everything on your account first</p>
+            <ul class="check-list">
+              <li>Up to 5 orders per download</li>
+              <li>Renamed PDF ZIP archive</li>
+              <li>Excel-ready .csv summary</li>
+              <li>All 12 supported Amazon stores</li>
+              <li>No account or credit card required</li>
+            </ul>
+            <a href="#how-it-works" class="btn btn-secondary btn-block">How to Use</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-label">Season Pass</div>
+            <div class="price-amount">$12 <span>one-time</span></div>
+            <p class="price-sub">Single payment &bull; No recurring billing</p>
+            <ul class="check-list">
+              <li>Unlimited orders &amp; invoice downloads</li>
+              <li>Official VAT PDFs + A4 summary fallback</li>
+              <li>Excel-ready CSV with VAT totals</li>
+              <li>Use on up to 3 Chrome browsers</li>
+              <li>14-day full refund guarantee</li>
+            </ul>
+            <a href="https://buy.polar.sh/polar_cl_vjqQn222yMX14Y03wbCIKEAv0XrFEq2CmJgb21vetmG" class="btn btn-primary btn-block" target="_blank" rel="noopener">Buy Season Pass — $12</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="price-label">Pro Annual &bull; Best Value</div>
+            <div class="price-amount">$29 <span>/ year</span></div>
+            <p class="price-sub">Covers every quarter all year long</p>
+            <ul class="check-list">
+              <li>Unlimited downloads all year</li>
+              <li>Priority Amazon layout updates</li>
+              <li>All 12 Amazon regions included</li>
+              <li>Use on up to 3 Chrome browsers</li>
+              <li>Cancel anytime in 1 click</li>
+              <li>14-day full refund guarantee</li>
+            </ul>
+            <a href="https://buy.polar.sh/polar_cl_sQPurmPFBh253hNsq9MErI6DPwyCFJei8WUyw0QJOCr" class="btn btn-amber btn-block" target="_blank" rel="noopener">Get Pro Annual — $29/yr</a>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          Checkout, receipts, and applicable VAT / sales taxes are securely handled by <strong>Polar.sh</strong> as Merchant of Record.
+          Read our <a href="terms.html">Terms &amp; 14-Day Refund Policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Does OrderBinder upload my Amazon login or order history?</summary>
+            <p>No. OrderBinder has no backend servers. It reads only the Amazon storefront tab you open inside Chrome and packages your PDFs and CSV directly on your computer. The only external request is optional license key validation with <code>api.polar.sh</code>.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens on Amazon.com orders without a VAT PDF?</summary>
+            <p>Some storefronts (especially Amazon.com retail orders) do not expose an official downloadable VAT invoice PDF. In those cases, OrderBinder creates a clean printable A4 receipt summary PDF locally from your Amazon order summary and labels it clearly in your CSV.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do refunds and cancellations work?</summary>
+            <p>Every paid plan comes with a straightforward 14-day refund guarantee — just email <a href="mailto:orderbinder.support@proton.me">orderbinder.support@proton.me</a> with your Polar order number. Pro Annual subscriptions can be canceled anytime in one click from your Polar receipt email.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which browsers are supported?</summary>
+            <p>Google Chrome and Chromium-based desktop browsers (such as Edge, Brave, or Arc) that support Manifest V3 extensions and the Side Panel API.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>&copy; 2026 OrderBinder</span>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Refunds</a>
+          <a href="mailto:orderbinder.support@proton.me">orderbinder.support@proton.me</a>
+        </div>
+      </div>
+      <p class="footer-disclaimer">
+        OrderBinder is an independent browser tool and is not affiliated with, endorsed by, or sponsored by Amazon.com, Inc. or any of its affiliates.
+        Generated summary PDFs are convenience records — verify official tax documents directly on Amazon if required by your accountant.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

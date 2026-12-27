@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — OrderBinder</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="OrderBinder logo">
+        <span>OrderBinder</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms &amp; Refunds</a>
+        <a href="mailto:orderbinder.support@proton.me">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <h1>Privacy Policy</h1>
+    <p class="legal-meta">Last updated: December 27, 2026</p>
+
+    <p>OrderBinder ("the Extension") helps users download their own Amazon order invoices and export an Excel-ready order summary for personal bookkeeping, accounting, and tax preparation.</p>
+
+    <h2>1. Local-Only Processing &amp; Data Minimization</h2>
+    <ul>
+      <li><strong>100% client-side:</strong> Order scanning, HTML parsing, PDF downloading, fallback summary PDF creation, CSV export, and ZIP packaging all run strictly inside your Chrome browser.</li>
+      <li><strong>No developer servers:</strong> OrderBinder does not run any backend server and never receives, stores, or sells your Amazon credentials, cookies, browsing history, order details, prices, or PDF invoices.</li>
+      <li><strong>Minimal local storage:</strong> Using <code>chrome.storage.local</code> strictly on your device, OrderBinder stores only a random local device ID and your optional Pro license key status, masked key label, and last check timestamp.</li>
+    </ul>
+
+    <h2>2. Network Requests</h2>
+    <p>The Extension only communicates with:</p>
+    <ul>
+      <li><strong>The Amazon store you open</strong> (e.g., <code>www.amazon.de</code>, <code>www.amazon.co.uk</code>, <code>www.amazon.com</code>) using your own signed-in session when you click <strong>1. Find My Orders</strong> or <strong>2. Download All Invoices (.zip)</strong>.</li>
+      <li><strong>Polar (<code>https://api.polar.sh</code>)</strong> solely when you manually activate, deactivate, or periodically validate (once every 24 hours) a paid license key.</li>
+    </ul>
+
+    <h2>3. Permissions</h2>
+    <ul>
+      <li><code>sidePanel</code>: Displays OrderBinder beside your open Amazon Orders tab.</li>
+      <li><code>storage</code>: Saves your optional license state locally.</li>
+      <li><code>scripting</code>: Connects OrderBinder to an Amazon tab that was already open before you installed the extension.</li>
+      <li><code>host_permissions</code> (Amazon storefronts &amp; <code>api.polar.sh</code>): Needed to fetch your own order/invoice pages and check optional license keys.</li>
+    </ul>
+
+    <h2>4. Cookies &amp; Tracking</h2>
+    <p>OrderBinder sets <strong>zero cookies</strong>, loads <strong>zero third-party SDKs</strong>, and contains <strong>no analytics, advertisements, or tracking pixels</strong>.</p>
+
+    <h2>5. Data Deletion</h2>
+    <p>You can delete all locally stored OrderBinder data (and deactivate any saved license key) at any time via <strong>More options &rarr; Clear Local Data</strong> inside the extension panel, or by uninstalling OrderBinder from Chrome.</p>
+
+    <h2>6. Age Requirement</h2>
+    <p>OrderBinder is a bookkeeping and tax-organization tool intended for adults and businesses (<strong>18+</strong>). It does not knowingly collect personal information from children.</p>
+
+    <h2>7. Contact</h2>
+    <p>For support or privacy questions, email <a href="mailto:orderbinder.support@proton.me">orderbinder.support@proton.me</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <span>&copy; 2026 OrderBinder</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="terms.html">Terms &amp; Refunds</a>
+          <a href="mailto:orderbinder.support@proton.me">orderbinder.support@proton.me</a>
+        </div>
+      </div>
+      <p class="footer-disclaimer">OrderBinder is an independent browser tool and is not affiliated with, endorsed by, or sponsored by Amazon.com, Inc. or any of its affiliates.</p>
+    </div>
+  </footer>
+</body>
+</html>
